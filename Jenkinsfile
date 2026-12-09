@@ -9,7 +9,7 @@ pipeline {
 
     tools {
         jdk   'JDK-21'      // name of the JDK tool in Manage Jenkins > Tools
-        maven 'Maven-3.9'   // name of the Maven tool in Manage Jenkins > Tools
+        maven 'Maven-3'   // name of the Maven tool in Manage Jenkins > Tools
     }
 
     parameters {

@@ -72,10 +72,10 @@ pipeline {
                             string(credentialsId: 'api-client-id',     variable: 'API_CLIENT_ID'),
                             string(credentialsId: 'api-client-secret', variable: 'API_CLIENT_SECRET')
                         ]) {
-                            sh mvnCmd
+                            bat mvnCmd
                         }
                     } else {
-                        sh mvnCmd
+                        bat mvnCmd
                     }
                 }
             }
